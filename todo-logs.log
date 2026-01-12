@@ -1,0 +1,125 @@
+2026-01-12T13:41:26.586+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Starting TodoManagementApplication using Java 25.0.1 with PID 11648 (D:\eclipse-workspace\todo-full-stack-mysql-security\target\classes started by Dell in D:\eclipse-workspace\todo-full-stack-mysql-security)
+2026-01-12T13:41:26.593+05:30 DEBUG 11648 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Running with Spring Boot v3.3.7, Spring v6.1.16
+2026-01-12T13:41:26.602+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-01-12T13:41:26.666+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-12T13:41:26.666+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-12T13:41:27.781+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-12T13:41:27.854+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 60 ms. Found 1 JPA repository interface.
+2026-01-12T13:41:29.023+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-01-12T13:41:29.044+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-12T13:41:29.045+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-01-12T13:41:29.288+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-01-12T13:41:29.299+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-12T13:41:29.300+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2633 ms
+2026-01-12T13:41:29.475+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-12T13:41:29.565+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-01-12T13:41:29.607+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-01-12T13:41:29.945+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-12T13:41:29.984+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-12T13:41:30.290+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7b22a149
+2026-01-12T13:41:30.292+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-12T13:41:30.366+05:30  WARN 11648 --- [todo-full-stack-mysql-security] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-12T13:41:31.274+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-12T13:41:31.330+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T13:41:31.825+05:30  WARN 11648 --- [todo-full-stack-mysql-security] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-12T13:41:31.866+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name createUserDetailsManager
+2026-01-12T13:41:32.343+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : LiveReload server is running on port 35729
+2026-01-12T13:41:32.391+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-01-12T13:41:32.402+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Started TodoManagementApplication in 6.189 seconds (process running for 6.631)
+2026-01-12T13:41:51.079+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Starting TodoManagementApplication using Java 25.0.1 with PID 7944 (D:\eclipse-workspace\todo-full-stack-mysql-security\target\classes started by Dell in D:\eclipse-workspace\todo-full-stack-mysql-security)
+2026-01-12T13:41:51.081+05:30 DEBUG 7944 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Running with Spring Boot v3.3.7, Spring v6.1.16
+2026-01-12T13:41:51.081+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-01-12T13:41:51.143+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-12T13:41:51.143+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-12T13:41:52.113+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-12T13:41:52.166+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 46 ms. Found 1 JPA repository interface.
+2026-01-12T13:41:52.904+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-01-12T13:41:52.924+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-12T13:41:52.925+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-01-12T13:41:53.146+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-01-12T13:41:53.156+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-12T13:41:53.157+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 2013 ms
+2026-01-12T13:41:53.321+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-12T13:41:53.387+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-01-12T13:41:53.426+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-01-12T13:41:53.729+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-12T13:41:53.768+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-12T13:41:54.105+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3903e602
+2026-01-12T13:41:54.109+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-12T13:41:54.168+05:30  WARN 7944 --- [todo-full-stack-mysql-security] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-12T13:41:54.853+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-12T13:41:54.892+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T13:41:55.351+05:30  WARN 7944 --- [todo-full-stack-mysql-security] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-12T13:41:55.387+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name createUserDetailsManager
+2026-01-12T13:41:55.878+05:30  WARN 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-01-12T13:41:55.905+05:30  WARN 7944 --- [todo-full-stack-mysql-security] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-01-12T13:41:55.908+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T13:41:55.915+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-12T13:41:55.930+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-12T13:41:55.947+05:30  INFO 7944 --- [todo-full-stack-mysql-security] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-01-12T13:41:55.978+05:30 ERROR 7944 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
+2026-01-12T13:42:29.017+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-12T13:42:29.017+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-12T13:42:29.019+05:30  INFO 11648 --- [todo-full-stack-mysql-security] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-01-12T13:42:50.639+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Starting TodoManagementApplication using Java 25.0.1 with PID 12976 (D:\eclipse-workspace\todo-full-stack-mysql-security\target\classes started by Dell in D:\eclipse-workspace\todo-full-stack-mysql-security)
+2026-01-12T13:42:50.643+05:30 DEBUG 12976 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : Running with Spring Boot v3.3.7, Spring v6.1.16
+2026-01-12T13:42:50.645+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] i.v.s.web.TodoManagementApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-01-12T13:42:50.792+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-01-12T13:42:50.794+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-01-12T13:42:52.387+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-12T13:42:52.506+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 105 ms. Found 1 JPA repository interface.
+2026-01-12T13:42:53.801+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-01-12T13:42:53.828+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-12T13:42:53.829+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2026-01-12T13:42:54.141+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] org.apache.jasper.servlet.TldScanner     : At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+2026-01-12T13:42:54.152+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-01-12T13:42:54.152+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3355 ms
+2026-01-12T13:42:54.373+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-01-12T13:42:54.490+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.3.Final
+2026-01-12T13:42:54.551+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-01-12T13:42:55.026+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-12T13:42:55.081+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-12T13:42:55.589+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@46165862
+2026-01-12T13:42:55.593+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-12T13:42:55.703+05:30  WARN 12976 --- [todo-full-stack-mysql-security] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-12T13:42:56.996+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-12T13:42:57.051+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T13:42:57.580+05:30  WARN 12976 --- [todo-full-stack-mysql-security] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-12T13:42:57.620+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name createUserDetailsManager
+2026-01-12T13:42:58.166+05:30  WARN 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-01-12T13:42:58.188+05:30  WARN 12976 --- [todo-full-stack-mysql-security] [restartedMain] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.context.ApplicationContextException: Failed to start bean 'webServerStartStop'
+2026-01-12T13:42:58.191+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-12T13:42:58.197+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-12T13:42:58.206+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-12T13:42:58.220+05:30  INFO 12976 --- [todo-full-stack-mysql-security] [restartedMain] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-01-12T13:42:58.250+05:30 ERROR 12976 --- [todo-full-stack-mysql-security] [restartedMain] o.s.b.d.LoggingFailureAnalysisReporter   : 
+
+***************************
+APPLICATION FAILED TO START
+***************************
+
+Description:
+
+Web server failed to start. Port 8081 was already in use.
+
+Action:
+
+Identify and stop the process that's listening on port 8081 or configure this application to listen on another port.
+
